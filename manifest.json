@@ -1,0 +1,12 @@
+
+{
+  "name": "Chess Pocket",
+  "short_name": "Chess Pocket",
+  "description": "Juega al ajedrez contra el ordenador.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#101a15",
+  "theme_color": "#17251e"
+}
