@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17251e">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Chess Pocket">
+  <title>Chess Pocket</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div class="brand">♟ CHESS POCKET</div>
+      <p>Tu partida, a tu manera.</p>
+    </header>
+
+    <section class="panel">
+      <div class="status" id="status">Preparando tablero...</div>
+      <div class="substatus" id="substatus">Turno de blancas</div>
+    </section>
+
+    <div class="board-wrap">
+      <div id="board" class="board"></div>
+    </div>
+
+    <section class="controls">
+      <label>
+        Dificultad
+        <select id="difficulty">
+          <option value="1">Fácil</option>
+          <option value="2" selected>Media</option>
+          <option value="3">Difícil</option>
+        </select>
+      </label>
+
+      <label>
+        Jugar con
+        <select id="color">
+          <option value="w">Blancas</option>
+          <option value="b">Negras</option>
+        </select>
+      </label>
+    </section>
+
+    <section class="buttons">
+      <button id="undo">↶ Deshacer</button>
+      <button id="restart">Nueva partida</button>
+    </section>
+
+    <p class="hint" id="hint">
+      Toca una pieza y después su destino.
+    </p>
+
+    <footer>Chess Pocket · Disfruta del ajedrez</footer>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
