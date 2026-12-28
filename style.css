@@ -1,0 +1,178 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #101a15;
+  color: #f5f3e9;
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.app {
+  width: min(100%, 520px);
+  margin: auto;
+  padding: 22px 16px 30px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 22px;
+}
+
+.brand {
+  font-size: 23px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+header p {
+  color: #a9b8aa;
+  margin-top: 7px;
+}
+
+.panel {
+  background: #1d2b23;
+  padding: 14px;
+  border-radius: 14px;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.status {
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.substatus {
+  color: #a9b8aa;
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+.board-wrap {
+  width: 100%;
+  padding: 5px;
+  background: #27392e;
+  border-radius: 9px;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: 5px;
+}
+
+.square {
+  border: 0;
+  border-radius: 0;
+  display: grid;
+  place-items: center;
+  position: relative;
+  padding: 0;
+  font-size: clamp(28px, 9vw, 48px);
+  cursor: pointer;
+  aspect-ratio: 1;
+}
+
+.light {
+  background: #e8dfc7;
+}
+
+.dark {
+  background: #759276;
+}
+
+.square.selected {
+  background: #e6c45b;
+}
+
+.square.target::after {
+  content: "";
+  width: 25%;
+  height: 25%;
+  border-radius: 50%;
+  background: #263d2d99;
+  position: absolute;
+}
+
+.piece-white {
+  color: #fffdf5;
+  text-shadow: 0 2px 2px #333, 0 0 2px #222;
+}
+
+.piece-black {
+  color: #202820;
+  text-shadow: 0 1px 1px #fff8;
+}
+
+.controls {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+label {
+  display: grid;
+  gap: 7px;
+  font-size: 13px;
+  color: #c4d0c4;
+}
+
+select, button {
+  border: 0;
+  border-radius: 10px;
+  padding: 12px;
+  font: inherit;
+}
+
+select {
+  background: #27392e;
+  color: white;
+  width: 100%;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+button {
+  background: #d7bd79;
+  color: #1c271e;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:active {
+  transform: scale(.98);
+}
+
+.hint {
+  color: #a9b8aa;
+  text-align: center;
+  font-size: 13px;
+  margin-top: 18px;
+  min-height: 18px;
+}
+
+footer {
+  color: #718174;
+  text-align: center;
+  font-size: 11px;
+  margin-top: 25px;
+}
+
+@media (max-width: 360px) {
+  .app {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+}
